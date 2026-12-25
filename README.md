@@ -6,9 +6,7 @@ StreamGuard AI captures one Windows application and hides sensitive text in a de
 
 ## Demo
 
-<video src="https://github.com/Nikita7704/StreamGuard-AI/raw/refs/heads/main/docs/assets/StreamGuard-AI-Demo.mp4" controls width="960"></video>
-
-[Download the demo video](docs/assets/StreamGuard-AI-Demo.mp4).
+[Download the demo video (MP4)](https://github.com/Nikita7704/StreamGuard-AI/raw/refs/heads/main/docs/assets/StreamGuard-AI-Demo.mp4).
 
 ## Quick start
 
