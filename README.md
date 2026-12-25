@@ -4,6 +4,12 @@ StreamGuard AI captures one Windows application and hides sensitive text in a de
 
 **Use fictional data for demos.** This experimental preview can miss brief or moving text. It does not change the original window or protect other capture software.
 
+## Demo
+
+<video src="https://github.com/Nikita7704/StreamGuard-AI/raw/refs/heads/main/docs/assets/StreamGuard-AI-Demo.mp4" controls width="960"></video>
+
+[Download the demo video](docs/assets/StreamGuard-AI-Demo.mp4).
+
 ## Quick start
 
 On Windows x64 with Python 3.13, open PowerShell in the project folder. Open a visible Notepad window and type `Email: demo@example.org`. Then run
